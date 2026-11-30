@@ -1,5 +1,7 @@
 # SAFEBD — Women's Safety & Missing Person Assistance Platform
 
+> **Live Demo:** Visit **[https://safe-bd.netlify.app](https://safe-bd.netlify.app)** to explore the deployed application. See [Demo login accounts](#demo-login-accounts) below for test credentials across all roles.
+
 SAFEBD helps families in Bangladesh report missing persons, submit GD (General Diary) documents,
 track verified cases, and coordinate **authorized** location assistance from police. It also gives
 registered individuals consent-based tools to stay safer: live location sharing, trusted contacts,
